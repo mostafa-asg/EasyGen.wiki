@@ -2,7 +2,7 @@ Two sets can also be "subtracted".For instance if you want to generate random nu
 ```
 [1..100]-[55..57]
 ```
-**NOTE :** add and subtract operation on Range are left associative.
+**NOTE :** add and subtract operation on Range are left associative.  
 **Example**
 ```
 [1..10]+[11..20]-[7..9]
