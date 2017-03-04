@@ -3,7 +3,8 @@ Ranges are great to generate only one random data.if you want to repeat this pro
 REP( [a..z] , 3 )
 ```
 **output** : generate 3 random character between *a* to *z*.Some possible outputs could be : **hck** or **dnb**
-The above statment generate random string which lengths is exactly 3.Rep can also use to generate random variable length string.Example:  
+The above statment generate random string which lengths is exactly 3.Rep can also use to generate random variable length string.  
+**Example** :  
 ```
 REP( [a..z] , 3 , 10 )
 ```
