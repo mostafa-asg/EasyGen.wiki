@@ -1,4 +1,0 @@
-# EasyGen Syntax
-
-* Ranges
-    *LongRange
