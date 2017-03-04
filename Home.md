@@ -1,1 +1,4 @@
-Welcome to the EasyGen wiki!
+# EasyGen Syntax
+
+* Ranges
+    *LongRange
