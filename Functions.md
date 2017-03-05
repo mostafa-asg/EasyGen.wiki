@@ -1,0 +1,26 @@
+EasyGen provides few functions to manipulate output.All functions are case sensitive.This functions are :  
+
+### NEW_LINE()
+As the name implies, NEW_LINE() inserts a new-line character  
+
+### TAB()
+As the name implies, TAB() inserts a **\t** character
+
+### REP( expression , number )  
+**parameters :**  
+1. _expression_ is any valid EasyGen expression that you know so far  
+2. _number_ means how many time, _expression_ will be repeated  
+for more information about REP, please visit : [Repetition](https://github.com/mostafa-asg/EasyGen/wiki/Repetition)
+
+### REP( expression , min_number , max_number )  
+This is another overload method of REP, and in this overload version, REP function generate random number between _min_number_ and _max_number_.Lets call this random number *N*, then REP repeat _expression_ *N* times.  
+for more information about REP, please visit : [Repetition](https://github.com/mostafa-asg/EasyGen/wiki/Repetition)  
+
+### DATE()
+DATE function generate current date.  
+
+### DATE( pattern )
+If you want to control the output, you can specify _pattern_. _pattern_ is any valid SimpleDateFormat class in Java.for more information about valid _pattern_, check SimpleDateFormat [documentation](http://docs.oracle.com/javase/6/docs/api/java/text/SimpleDateFormat.html)
+
+
+
