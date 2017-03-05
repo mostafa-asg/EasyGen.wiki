@@ -1,4 +1,4 @@
-In EasyGen you can send generated output to File or Console(standard output).To do that you can use pre built functions that EasyGen provides for you.
+In EasyGen you can send generated output to a File or Console(standard output).To do that you can use pre built functions that EasyGen provides for you.
 
 ### CONSOLE( expression )
 **parameters :**  
