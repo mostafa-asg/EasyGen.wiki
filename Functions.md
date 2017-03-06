@@ -8,7 +8,7 @@ As the name implies, TAB() inserts a **\t** character
 
 ### REP( expression , number )  
 **parameters :**  
-1. _expression_ is any valid EasyGen expression that you know so far  
+1. _expression_ is any valid EasyGen expression
 2. _number_ means how many time, _expression_ will be repeated  
 for more information about REP, please visit : [Repetition](https://github.com/mostafa-asg/EasyGen/wiki/Repetition)
 
@@ -22,5 +22,31 @@ DATE function generate current date.
 ### DATE( pattern )
 If you want to control the output, you can specify _pattern_. _pattern_ is any valid SimpleDateFormat class in Java.for more information about valid _pattern_, check SimpleDateFormat [documentation](http://docs.oracle.com/javase/6/docs/api/java/text/SimpleDateFormat.html)
 
+### PAD_LEFT( expression , minLength , fillChar )
+**parameters :**  
+1. _expression_ is any valid EasyGen expression  
+2. _minLength_ is the minimum length that you want to be filled  
+3. _fillChar_ is a character to fill  
+**Example :**  
+```
+PAD_LEFT(abc , 5 , *) generate the output of **abc
+PAD_LEFT(abcde , 5 , *) generate the output of abcde
+PAD_LEFT(abcdefg , 5 , *) generate the output of abcdefg
+``` 
 
+### PAD_RIGHT( expression , minLength , fillChar )
+**parameters :**  
+1. _expression_ is any valid EasyGen expression  
+2. _minLength_ is the minimum length that you want to be filled  
+3. _fillChar_ is a character to fill  
+**Example :**  
+```
+PAD_RIGHT(abc , 5 , *) generate the output of abc**
+PAD_RIGHT(abcde , 5 , *) generate the output of abcde
+PAD_RIGHT(abcdefg , 5 , *) generate the output of abcdefg
+``` 
+
+### IDENTITY( seed , increment )
+Generate a number which start from seed.Subsequent call, will increase the generated number by _increment_.  
+**Note :** The first call of IDENTITY always must be with two parameters.The subsequent call you can omit the parameters and just write _IDENTITY()_
 
