@@ -50,3 +50,20 @@ PAD_RIGHT(abcdefg , 5 , *) generate the output of abcdefg
 Generate a number which start from seed.Subsequent call, will increase the generated number by _increment_.  
 **Note :** The first call of IDENTITY always must be with two parameters.The subsequent call you can omit the parameters and just write _IDENTITY()_
 
+### MD2()
+Generate random MD2 digest as a 32 character hex string  
+
+### MD5()
+Generate random MD5 digest as a 32 character hex string  
+
+### SHA1()
+Generate random SHA-1 digest as a 40 character hex string  
+
+### SHA256()
+Generate random SHA-256 digest as a 64 character hex string  
+
+### SHA512()
+Generate random SHA-512 digest as a 128 character hex string
+
+
+
