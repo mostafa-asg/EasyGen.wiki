@@ -16,10 +16,10 @@ for more information about REP, please visit : [Repetition](https://github.com/m
 This is another overload method of REP, and in this overload version, REP function generate random number between _min_number_ and _max_number_.Lets call this random number *N*, then REP repeat _expression_ *N* times.  
 for more information about REP, please visit : [Repetition](https://github.com/mostafa-asg/EasyGen/wiki/Repetition)  
 
-### DATE()
-DATE function generate current date.  
+### TODAY()
+generate current date.  
 
-### DATE( pattern )
+### TODAY( pattern )
 If you want to control the output, you can specify _pattern_. _pattern_ is any valid SimpleDateFormat class in Java.for more information about valid _pattern_, check SimpleDateFormat [documentation](http://docs.oracle.com/javase/6/docs/api/java/text/SimpleDateFormat.html)
 
 ### PAD_LEFT( expression , minLength , fillChar )
