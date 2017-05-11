@@ -46,6 +46,15 @@ generate _random_ date between _startDate_ and _endDate_.
 2. _endDate_ is similar to _startDate_
 3. _outputPattern_ is any valid SimpleDateFormat's pattern in Java.For more information about valid _pattern_, check SimpleDateFormat [documentation](http://docs.oracle.com/javase/6/docs/api/java/text/SimpleDateFormat.html)  
 
+### TIMESTAMP()
+generate current time as Unix time (also known as POSIX time or epoch time) 
+
+### TIMESTAMP(from)
+generate Unix time (also known as POSIX time or epoch time) between from and current time
+
+### TIMESTAMP(from,to)
+generate Unix time (also known as POSIX time or epoch time) between from and to
+
 ### PAD_LEFT( expression , minLength , fillChar )
 **parameters :**  
 1. _expression_ is any valid EasyGen expression  
